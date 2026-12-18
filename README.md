@@ -4,7 +4,7 @@
 <!-- BEGINNING OF NOTES INDEX HOOK -->
 ## Notes by Tag
 
-Last updated: 2026-10-22
+Last updated: 2026-12-18
 
 ### Tags
 - [acme](#acme)
@@ -123,6 +123,7 @@ Last updated: 2026-10-22
 - [surge](#surge)
 - [tar](#tar)
 - [terminal](#terminal)
+- [terraform](#terraform)
 - [testing](#testing)
 - [tini](#tini)
 - [tls](#tls)
@@ -487,6 +488,7 @@ Last updated: 2026-10-22
 
 <a id="kubernetes"></a>
 ### kubernetes
+- [Terraform data source 在 plan 阶段读取，带时效的 kubeconfig 要从 plan 开始算](notes/01MA3KYMVFVG0VTPM9K289WQJ8.md) - 2026-12-18
 - [从运行中的 Pod 复制 ConfigMap 配置文件](notes/01M0FWEMKXCRX14BDASDDZYPMJ.md) - 2026-08-20
 - [tar 管道不落盘传输文件与目录](notes/01M0FXH03FSDXYHZJSJWHP0HHK.md) - 2026-08-20
 - [kubectl create ingress 的 tls host 与 rule host 绑定](notes/01M0BQK6AVRPF6546B26MRM0FK.md) - 2026-08-19
@@ -729,6 +731,10 @@ Last updated: 2026-10-22
 - [修复 macos 下使用 rbw 获取密钥卡顿](notes/01KD8H0C73KVSSNAP9GFMMF46J.md) - 2025-12-24
 - [kitty 下使用 fcitx5 的问题](notes/01KD788PBV10B31ABJR1FF3MPG.md) - 2025-12-24
 - [获取终端命令运行的平均时间](notes/01KC93NW0AEVV9Q51PC36JW0F4.md) - 2025-12-12
+
+<a id="terraform"></a>
+### terraform
+- [Terraform data source 在 plan 阶段读取，带时效的 kubeconfig 要从 plan 开始算](notes/01MA3KYMVFVG0VTPM9K289WQJ8.md) - 2026-12-18
 
 <a id="testing"></a>
 ### testing
